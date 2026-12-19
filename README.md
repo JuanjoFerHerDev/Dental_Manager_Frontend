@@ -1,16 +1,41 @@
-# React + Vite
+# Dentist_Manager_Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend de una aplicación web para la gestión de clínicas dentales. Proporciona una interfaz gráfica para interactuar con el backend y gestionar la información de los pacientes.
 
-Currently, two official plugins are available:
+## Tecnologías
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- JavaScript
+- React
+- Vite
+- React Router
+- TanStack Query
+- Axios
+- CSS
 
-## React Compiler
+## Funcionalidades implementadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Visualización de pacientes activos.
+- Registro de nuevos pacientes mediante formularios.
+- Búsqueda de pacientes por nombre.
+- Búsqueda dinámica con debounce.
+- Baja lógica de pacientes.
+- Ventanas modales para formularios y confirmaciones.
 
-## Expanding the ESLint configuration
+## Estructura del proyecto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+El frontend sigue una estructura organizada por responsabilidades:
+
+- Components: contiene los componentes reutilizables de la interfaz.
+- Pages: contiene las páginas principales de la aplicación.
+- Services: gestiona la comunicación con la API REST.
+- Styles: contiene las variables y los estilos globales.
+
+## Comunicación con el backend
+
+La aplicación utiliza Axios para realizar peticiones HTTP al backend desarrollado con Spring Boot.
+
+TanStack Query gestiona las consultas, las mutaciones y la actualización de los datos.
+
+## Estado del proyecto
+
+En desarrollo. Se irán incorporando nuevas funcionalidades de gestión clínica a medida que avance el proyecto.
