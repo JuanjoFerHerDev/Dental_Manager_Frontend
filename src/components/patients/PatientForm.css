@@ -1,0 +1,33 @@
+.patient-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-text);
+}
+
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.form-error {
+    margin: 0;
+    padding: 10px 12px;
+    background-color: #FEF2F2;
+    color: var(--color-danger);
+    border-radius: var(--border-radius);
+    font-size: 14px;
+}

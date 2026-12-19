@@ -1,0 +1,41 @@
+.button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: background-color 0.2s ease;
+}
+
+/* Botón principal */
+.button-primary {
+    background-color: var(--color-primary);
+    color: white;
+}
+
+.button-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+/* Botón secundario */
+.button-secondary {
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
+}
+
+.button-secondary:hover {
+    background-color: #DBEAFE;
+}
+
+/* Botón de peligro */
+.button-danger {
+    background-color: var(--color-danger);
+    color: white;
+}
+
+.button-danger:hover {
+    background-color: var(--color-danger-hover);
+}
+.button-small {
+    padding: 6px 10px;
+    font-size: 12px;
+}

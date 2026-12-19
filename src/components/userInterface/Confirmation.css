@@ -1,0 +1,18 @@
+.confirmation {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.confirmation p {
+    margin: 0;
+    color: var(--color-text-secondary);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.confirmation-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
