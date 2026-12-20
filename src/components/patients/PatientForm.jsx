@@ -4,7 +4,8 @@ import patientService from '../../services/patientService';
 import Button from '../userInterface/Button';
 import Input from '../userInterface/Input';
 
-import './PatientForm.css';
+import '../userInterface/Form.css';
+
 
 function PatientForm({ onClose, onPatientCreated }) {
     const [formData, setFormData] = useState({
@@ -52,7 +53,7 @@ function PatientForm({ onClose, onPatientCreated }) {
     };
 
     return (
-        <form className="patient-form" onSubmit={handleSubmit}>
+        <form className="form" onSubmit={handleSubmit}>
 
             <div className="form-group">
                 <label htmlFor="name">Nombre *</label>
